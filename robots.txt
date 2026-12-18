@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://onixpecas.com.br/sitemap.xml
+Sitemap: https://onixpecasautomotivas.com.br/sitemap.xml
